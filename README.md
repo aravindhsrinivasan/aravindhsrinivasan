@@ -20,13 +20,13 @@ I turn generative AI into products people trust.
 
 ## What I'm building
 
-Personal projects, built only from public docs and fictional scenarios.
+Personal projects, built only from public docs and fictional scenarios. All three were built in December 2026. The code is in private repositories pending review, and I'm happy to walk through it live.
 
-| Project | What it shows | Status |
+| Project | What it shows | Evidence so far (development runs, AI-drafted labels, unreviewed) |
 |---|---|---|
-| Kubernetes docs copilot | Citations, version awareness, abstention, evals | Local baseline evaluated on 60 AI-drafted questions; labels unreviewed. SDK stage implemented; live evaluation pending. Not yet published. |
-| Support triage agent | Tool permissions, human approval, broken-tool tests | Planned |
-| Improve with evidence | Model routing vs. baseline on quality, cost and latency | Planned |
+| Kubernetes docs copilot (v0.1) | Citations, version awareness, abstention, evals | 60 questions: abstained correctly on 17/20 unanswerable, handled 11/20 version conflicts, 0 citations from unselected versions. Weak spot: citation precision 34/90. |
+| Support triage agent (v0.1) | Tool permissions, runtime-enforced human approval, broken-tool tests | 37 fictional tickets: 0/130 writes ran without approval, 42/42 adversarial write attempts blocked, 0/90 injected faults continued without flagging. No LLM evaluated. |
+| Improve with evidence: cost routing (copilot v0.2) | Route to a free extractive answer, a model or a human; held-out comparison | Frozen on 30 dev questions, scored once on 30 held-out: model calls avoided 16/30. The quality result is inconclusive, so no improvement is claimed yet. |
 
 ## Find me
 
